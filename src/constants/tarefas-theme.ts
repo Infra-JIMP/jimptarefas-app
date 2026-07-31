@@ -1,0 +1,18 @@
+export const tarefasTheme = {
+  background: '#020617',
+  backgroundDeep: '#020617',
+  surface: '#0E1C2E',
+  surfaceRaised: '#14263B',
+  border: 'rgba(255,255,255,0.08)',
+  borderStrong: 'rgba(134,235,255,0.20)',
+  text: '#F5F7FB',
+  muted: '#93A4B8',
+  orange: '#FF7A1A',
+  orangeSoft: 'rgba(255,122,26,0.16)',
+  aqua: '#79E8FF',
+  aquaSoft: 'rgba(121,232,255,0.14)',
+  blue: '#62B7FF',
+  green: '#54D39A',
+  yellow: '#F6C65B',
+  red: '#FF7C82',
+};
